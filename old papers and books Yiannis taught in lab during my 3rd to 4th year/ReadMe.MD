@@ -10,3 +10,4 @@ Summer 2014 - Fall 2016.
 
 Also the reference book from CMSC 828Y - Advanced Topics in Information Processing; Vision for Cognitive Robots: Recognition, Navigation and Manipulation by John Aloimonos 
 - Hartley, R., & Zisserman, A. (2003). Multiple view geometry in computer vision (2nd ed.). Cambridge University Press. https://doi.org/10.1017/CBO9780511811685
+- Gärdenfors, Peter. The geometry of meaning: Semantics based on conceptual spaces. The MIT Press, 2014.
